@@ -10,7 +10,8 @@
       "env": {
         "WP_API_URL": "https://independent-yak-9e4ef3.instawp.site/wp-json/mcp/novamira",
         "WP_API_USERNAME": "buxucupino7628",
-        "WP_API_PASSWORD": "DMuu4gRpxiPRZoFycPJ823de"
+        "WP_API_PASSWORD": "DMuu4gRpxiPRZoFycPJ823de",
+        "OAUTH_ENABLED": "false"
       }
     }
   }
